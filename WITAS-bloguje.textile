@@ -193,10 +193,10 @@ select {
   <img src="https://www.kasandbox.org/programming-images/landscapes/beach-waves-daytime.png" alt="A happy Beaver" width="83%">
   
   <h2 id="blog">Blog</h2>
-  <a href="#DD"><button class="styled"
-        type="button">
+  <a href="#DD">
+        
    Dzien dzisiejszy
-</button></a>
+</a>
   <h3>26.06.2019r.</h3>
   
   <p>Dzisiaj było 30 stopni w cieniu przez co piasek bardzo mocno parzył.W porcie nadal stoi "Unicus".Może jutro przypłynie "Dragon".Byliśmy też po stronie wschodniej na pysznych lodach w "Górze Lodowej".(pod spodem znajduje się mój ranking lodów).</p>
