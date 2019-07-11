@@ -342,44 +342,7 @@ select {
   <h3 id="DD">10.07.2019r.</h3>
   <p>Dzisiaj mielismy przerwe od obiadu wiec poszlismy do <em>Starej pierogarni</em>.Babcia zjadla pierogi ze szpinakiem dziadek ruskie i ze szpinakiem, a ja ruskie.
 Po nim poszlismy z babcia n wschodnia srtrone.Gdy przechodlismy przez kladke zaczelo lac i zaczela sie burza z piorunami.Musielismy sie gdzies schowac.Gdy wracalismy zaczelo znowu lac.  </p>
-  <label for="story">Dodaj komentarz</label>
-
-<textarea id="story" name="story"
-          rows="5" cols="50">
-
-</textarea>
-
- <label for="pet-select">Wybierz ulubione zwierze:</label>
-
-<select id="pet-select">
-    <option value="">--Wybierz opcje--</option>
-    <option value="dog">pies</option>
-    <option value="cat">kot</option>
-    <option value="hamster">chomik</option>
-    <option value="parrot">papuga</option>
-    <option value="spider">pająk</option>
-    <option value="goldfish">złota rybka</option>
-</select>
-<label>Wybierz ulubiona miejscowosc</label>
-<select>
- <option>--Wybierz opcje--</option>
-    <option>Szczecin</option>
-     <option>Swinoujscie</option>
-     <option>Miedzyzdroje</option>
-      <option>Miedzywodzie</option>
-       <option>Kolobrzeg</option>
-        <option>Mrzeżyno</option>
-         <option>Darlowo/darlówek</option>
-          <option>Ustka</option>
-           <option>Rowy</option>
-            <option>Leba</option>
-             <option>Wladyslawowo</option>
-              <option>Hel</option>
-               <option>Sopot/gdansk/gdynia</option>
-                <option>Elblag</option>
-                 <option>Krynica morska</option>
-</select>
-<h3>Pies czy nie?</h3>
+  
 <img class="miko" id="pies" src="https://www.kasandbox.org/programming-images/animals/dogs_collies.png" >
    <h6>Autor: Jakub Witkowski</h6></div>
     </body>
